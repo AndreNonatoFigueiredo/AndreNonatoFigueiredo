@@ -3,13 +3,14 @@
 # Hi, I'm André Figueiredo
 ### Data & AI Engineer
 
-I build governed data platforms — lakehouses, production pipelines — and the AI agents that run on top of them. Recent work includes a text-to-SQL + RAG sales-intelligence agent combining PostgreSQL and Qdrant vector search.
+I build governed data platforms on **Databricks** — lakehouses, production pipelines — and the AI agents that run on top of them. Recent work includes a text-to-SQL + RAG sales-intelligence agent combining PostgreSQL and Qdrant vector search.
 
 </div>
 
 ## 🔭 Currently
 
-- Building lakehouse/data platforms with **Microsoft Fabric**, **Databricks** & **dbt** models
+- Building lakehouse platforms on **Databricks** (Delta Lake, medallion architecture, dimensional modeling)
+- Modeling data with **dbt** and delivering on **Microsoft Fabric** when the stack calls for it
 - Building production-grade **AI agents** (RAG + LangGraph) on top of governed data
 
 ## 📌 Featured Projects
@@ -19,6 +20,7 @@ _Synced automatically from my [pinned repositories](https://github.com/AndreNona
 <!-- FEATURED-PROJECTS:START -->
 | Project | Description |
 |---|---|
+| [**databricks_modelagem_dados**](https://github.com/AndreNonatoFigueiredo/databricks_modelagem_dados) | Data warehouse on Databricks — Bronze/Silver/Gold medallion with Delta Lake, SCD Type 2, incremental MERGE and a star-schema Gold layer `Jupyter Notebook` |
 | [**workshop-agent-harness**](https://github.com/AndreNonatoFigueiredo/workshop-agent-harness) | Agente Analítico de Vendas — projeto pessoal baseado no workshop de agent harness `Python` |
 | [**eCommerceDataAnalysisMCP**](https://github.com/AndreNonatoFigueiredo/eCommerceDataAnalysisMCP) | _No description yet._ `TypeScript` |
 <!-- FEATURED-PROJECTS:END -->
@@ -27,12 +29,12 @@ _Synced automatically from my [pinned repositories](https://github.com/AndreNona
 
 **Data Engineering & Analytics**
 
-![dbt](https://img.shields.io/badge/dbt-0F172A?style=flat-square&logo=dbt&logoColor=FF694B)
 ![Databricks](https://img.shields.io/badge/Databricks-0F172A?style=flat-square&logo=databricks&logoColor=FF3621)
-![Microsoft Fabric](https://img.shields.io/badge/Microsoft%20Fabric-0F172A?style=flat-square&logoColor=22D3EE)
-![Apache Spark](https://img.shields.io/badge/Apache%20Spark-0F172A?style=flat-square&logo=apachespark&logoColor=E25A1C)
-![Power BI](https://img.shields.io/badge/Power%20BI-0F172A?style=flat-square&logo=powerbi&logoColor=F2C811)
 ![Delta Lake](https://img.shields.io/badge/Delta%20Lake-0F172A?style=flat-square&logoColor=A78BFA)
+![Apache Spark](https://img.shields.io/badge/Apache%20Spark-0F172A?style=flat-square&logo=apachespark&logoColor=E25A1C)
+![dbt](https://img.shields.io/badge/dbt-0F172A?style=flat-square&logo=dbt&logoColor=FF694B)
+![Microsoft Fabric](https://img.shields.io/badge/Microsoft%20Fabric-0F172A?style=flat-square&logoColor=22D3EE)
+![Power BI](https://img.shields.io/badge/Power%20BI-0F172A?style=flat-square&logo=powerbi&logoColor=F2C811)
 
 **Cloud & DevOps**
 
