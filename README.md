@@ -3,7 +3,7 @@
 # Hi, I'm André Figueiredo
 ### Data & AI Engineer
 
-I build governed data platforms on **Databricks** — lakehouses, production pipelines — and the AI agents that run on top of them. Recent work includes a text-to-SQL + RAG sales-intelligence agent combining PostgreSQL and Qdrant vector search.
+I build governed data platforms on **Databricks** — lakehouses, production pipelines — and the AI agents that run on top of them. Recent work includes an agent-built Databricks lakehouse with a Genie copilot, developed with Claude Code and the Databricks AI Dev Kit, and a text-to-SQL + RAG sales-intelligence agent combining PostgreSQL and Qdrant vector search.
 
 </div>
 
@@ -36,12 +36,17 @@ _Synced automatically from my [pinned repositories](https://github.com/AndreNona
 ![dbt](https://img.shields.io/badge/dbt-0F172A?style=flat-square&logo=dbt&logoColor=FF694B)
 ![Microsoft Fabric](https://img.shields.io/badge/Microsoft%20Fabric-0F172A?style=flat-square&logoColor=22D3EE)
 ![Power BI](https://img.shields.io/badge/Power%20BI-0F172A?style=flat-square&logo=powerbi&logoColor=F2C811)
+![Unity Catalog](https://img.shields.io/badge/Unity%20Catalog-0F172A?style=flat-square&logo=databricks&logoColor=FF3621)
+![Lakeflow](https://img.shields.io/badge/Lakeflow-0F172A?style=flat-square&logo=databricks&logoColor=FF3621)
+![AI/BI Dashboards](https://img.shields.io/badge/AI%2FBI%20Dashboards-0F172A?style=flat-square&logo=databricks&logoColor=FF3621)
 
 **Cloud & DevOps**
 
 ![Azure Data Factory](https://img.shields.io/badge/Azure%20Data%20Factory-0F172A?style=flat-square&logo=microsoftazure&logoColor=0089D6)
 ![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-0F172A?style=flat-square&logo=azuredevops&logoColor=0078D7)
 ![OneLake](https://img.shields.io/badge/OneLake-0F172A?style=flat-square&logoColor=22D3EE)
+![Databricks Asset Bundles](https://img.shields.io/badge/Databricks%20Asset%20Bundles-0F172A?style=flat-square&logo=databricks&logoColor=FF3621)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-0F172A?style=flat-square&logo=githubactions&logoColor=2088FF)
 
 **AI Engineering**
 
@@ -49,6 +54,10 @@ _Synced automatically from my [pinned repositories](https://github.com/AndreNona
 ![Qdrant](https://img.shields.io/badge/Qdrant-0F172A?style=flat-square&logo=qdrant&logoColor=DC244C)
 ![FastAPI](https://img.shields.io/badge/FastAPI-0F172A?style=flat-square&logo=fastapi&logoColor=009688)
 ![React](https://img.shields.io/badge/React-0F172A?style=flat-square&logo=react&logoColor=61DAFB)
+![Databricks Genie](https://img.shields.io/badge/Databricks%20Genie-0F172A?style=flat-square&logo=databricks&logoColor=FF3621)
+![Claude Code](https://img.shields.io/badge/Claude%20Code-0F172A?style=flat-square&logo=anthropic&logoColor=D97757)
+![Databricks AI Dev Kit](https://img.shields.io/badge/Databricks%20AI%20Dev%20Kit-0F172A?style=flat-square&logo=databricks&logoColor=FF3621)
+![MCP](https://img.shields.io/badge/MCP-0F172A?style=flat-square&logo=modelcontextprotocol&logoColor=FFFFFF)
 
 **Languages**
 
