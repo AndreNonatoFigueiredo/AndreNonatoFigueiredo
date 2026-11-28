@@ -20,6 +20,7 @@ _Synced automatically from my [pinned repositories](https://github.com/AndreNona
 <!-- FEATURED-PROJECTS:START -->
 | Project | Description |
 |---|---|
+| [**lakehouse-databricks-ai-dev-kit**](https://github.com/AndreNonatoFigueiredo/lakehouse-databricks-ai-dev-kit) | An agent-built lakehouse on Databricks: Lakeflow pipeline, Unity Catalog governance, metric view, AI/BI dashboard and a Genie copilot, built with Claude Code in VS Code and the Databricks AI Dev Kit skills. `Python` |
 | [**databricks_modelagem_dados**](https://github.com/AndreNonatoFigueiredo/databricks_modelagem_dados) | Data warehouse on Databricks — Bronze/Silver/Gold medallion with Delta Lake, SCD Type 2, incremental MERGE and a star-schema Gold layer `Jupyter Notebook` |
 | [**workshop-agent-harness**](https://github.com/AndreNonatoFigueiredo/workshop-agent-harness) | Agente Analítico de Vendas — projeto pessoal baseado no workshop de agent harness `Python` |
 | [**eCommerceDataAnalysisMCP**](https://github.com/AndreNonatoFigueiredo/eCommerceDataAnalysisMCP) | _No description yet._ `TypeScript` |
